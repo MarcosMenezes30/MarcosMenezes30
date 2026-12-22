@@ -12,7 +12,7 @@
 
 Computer Engineering student at SENAI CIMATEC, based in Salvador, Bahia. I enjoy turning ideas into useful systems and exploring the intersection of AWS, cloud computing, artificial intelligence, web development and solution architecture.
 
-- AWS Golden Student Builder Group Leader and Campus Leader
+- AWS Student Builder Group Leader and Campus Leader
 - Currently building projects with Python, REST APIs, AI and AWS
 - Interested in Data/AI, DevOps and Solution Architecture
 - Portfolio: [marcostelesdemenezes.vercel.app](https://marcostelesdemenezes.vercel.app/)
